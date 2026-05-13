@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 logic | Library</title>
+  <meta name="description" content="Learning library for the 404 logic coding club" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="library">
+  <div class="page-loader" id="pageLoader"><div class="loader-grid"></div><p>loading library</p></div>
+  <div class="scanlines"></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand"><span class="brand-badge">404</span><span class="brand-text">logic</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="library.html" class="active">Library</a>
+        <a href="roadmaps.html">Roadmaps</a>
+        <a href="projects.html">Projects</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="events.html">Events and News</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="nav-cta">Join Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container reveal">
+        <p class="eyebrow">resource library</p>
+        <h1>Learn by track</h1>
+        <p>Search and explore student friendly resources practice ideas and project paths</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="library-toolbar reveal">
+          <input type="search" id="librarySearch" placeholder="Search topics resources exercises or projects" aria-label="Search library" />
+        </div>
+        <div id="libraryGrid" class="library-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><div class="brand footer-brand">
+          <img src="assets/img/logo.png" alt="404 logic logo" class="brand-logo" />
+          <span class="brand-text-wrap">
+            <span class="brand-text">404 logic</span>
+            <span class="brand-subtext">coding club</span>
+          </span>
+        </div><p>Organized learning for every student path</p></div>
+      <div><h4>Explore</h4><a href="roadmaps.html">Roadmaps</a><a href="projects.html">Projects</a><a href="challenges.html">Challenges</a></div>
+      <div><h4>Need a start</h4><p>Use search to find your next move</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

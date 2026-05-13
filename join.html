@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 logic | Join Us</title>
+  <meta name="description" content="Join the 404 logic school coding club" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="join">
+  <div class="page-loader" id="pageLoader"><div class="loader-grid"></div><p>loading join form</p></div>
+  <div class="scanlines"></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand"><span class="brand-badge">404</span><span class="brand-text">logic</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="library.html">Library</a>
+        <a href="roadmaps.html">Roadmaps</a>
+        <a href="projects.html">Projects</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="events.html">Events and News</a>
+        <a href="about.html">About</a>
+        <a href="join.html" class="active nav-cta">Join Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container reveal">
+        <p class="eyebrow">member access request</p>
+        <h1>Join Us</h1>
+        <p>Become part of the school coding club and start learning building and growing with the team</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container join-layout">
+        <div class="panel reveal">
+          <p class="eyebrow">why join</p>
+          <h2>Enter the club hub</h2>
+          <ul class="join-benefits">
+            <li>Access organized resources and skill tracks</li>
+            <li>Join projects workshops and challenge rounds</li>
+            <li>Meet students who love coding and building</li>
+            <li>Grow your portfolio with guided practice</li>
+          </ul>
+        </div>
+
+        <div class="form-panel reveal delay-1">
+          <div class="form-head">
+            <p class="eyebrow">registration</p>
+            <h2>Student Join Form</h2>
+          </div>
+          <form id="joinForm" class="join-form" action="https://formspree.io/f/xdapbbao" method="POST" novalidate>
+            <div class="field-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="student@example.com" required />
+              <small class="field-error"></small>
+            </div>
+            <div class="field-group">
+              <label for="username">Username</label>
+              <input type="text" id="username" name="username" placeholder="Your club name" required />
+              <small class="field-error"></small>
+            </div>
+            <div class="field-group">
+              <label for="grade">Grade</label>
+              <input type="text" id="grade" name="grade" placeholder="Grade level" required />
+              <small class="field-error"></small>
+            </div>
+            <div class="field-group">
+              <label for="studySystem">Study System</label>
+              <div class="select-wrap">
+                <select id="studySystem" name="studySystem" required>
+                  <option value="" selected disabled hidden>Select one</option>
+                  <option value="BTEC">BTEC</option>
+                  <option value="Academic">Academic</option>
+                </select>
+              </div>
+              <small class="field-error"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="joinSubmitBtn">Send Request</button>
+            <div class="form-status" id="formStatus" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><div class="brand footer-brand">
+          <img src="assets/img/logo.png" alt="404 logic logo" class="brand-logo" />
+          <span class="brand-text-wrap">
+            <span class="brand-text">404 logic</span>
+            <span class="brand-subtext">coding club</span>
+          </span>
+        </div><p>Ready to join the build side of school</p></div>
+      <div><h4>Before you submit</h4><a href="library.html">Explore Library</a><a href="projects.html">See Projects</a><a href="about.html">About Club</a></div>
+      <div><h4>Form mode</h4><p>Validated dynamic and connected with Formspree</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
